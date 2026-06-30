@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite Database
+*.db
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
